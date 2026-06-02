@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Screen Reader Only Utility Demo</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div class="container">
+      <header class="header" aria-labelledby="demo-title">
+        <div>
+          <h1 id="demo-title">sr-only Utility Demo</h1>
+          <p class="subtitle">Hide text visually while keeping it available to screen readers.</p>
+        </div>
+
+        <button class="icon-button" type="button">
+          <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="16.65" y1="16.65" x2="21" y2="21"></line>
+          </svg>
+          <span class="sr-only">Search</span>
+        </button>
+      </header>
+
+      <main id="main-content" tabindex="-1" aria-labelledby="example-heading">
+        <h2 id="example-heading">How this helps accessibility</h2>
+
+        <section class="card" aria-labelledby="icon-only-label">
+          <h3 id="icon-only-label">1. Icon-only control with accessible name</h3>
+          <p>
+            The search button shows only an icon on screen. The hidden text inside
+            <span class="kbd">.sr-only</span> gives it a readable name for assistive technology.
+          </p>
+        </section>
+
+        <section class="card" aria-labelledby="skip-link-label">
+          <h3 id="skip-link-label">2. Skip link for keyboard users</h3>
+          <p>
+            Press <span class="kbd">Tab</span> on page load to reveal the skip link,
+            then jump directly to this main content area.
+          </p>
+        </section>
+
+        <section class="card" aria-labelledby="utility-label">
+          <h3 id="utility-label">3. Utility class behavior</h3>
+          <p>This sentence includes a hidden clarification:</p>
+          <p>
+            Status: Successful
+            <span class="sr-only">. Update completed without visual interruption.</span>
+          </p>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
