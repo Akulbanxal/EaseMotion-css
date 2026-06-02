@@ -6,23 +6,23 @@ It provides a responsive container utility set with a centered default container
 2. How is it used?
 
 ```html
-<div class="container">
+<div class="ease-container">
   Content
 </div>
 
-<div class="container-sm">
+<div class="ease-container-sm">
   Content
 </div>
 
-<div class="container-md">
+<div class="ease-container-md">
   Content
 </div>
 
-<div class="container-lg">
+<div class="ease-container-lg">
   Content
 </div>
 
-<div class="container-xl">
+<div class="ease-container-xl">
   Content
 </div>
 ```
