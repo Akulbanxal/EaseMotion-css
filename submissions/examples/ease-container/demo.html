@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Responsive Container Utility Demo</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="hero">
+      <div class="container-xl">
+        <h1>Responsive container utility</h1>
+        <p class="lead">
+          A mobile-first container system with centered layout, responsive horizontal padding,
+          and width variants for common page scales.
+        </p>
+        <div class="badge-row" aria-label="Container features">
+          <span class="badge">Full width by default</span>
+          <span class="badge">Auto centered</span>
+          <span class="badge">Mobile-first padding</span>
+          <span class="badge">Four max-width variants</span>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="section">
+        <div class="container-xl">
+          <div class="panel">
+            <div class="panel-header">
+              <div>
+                <div class="panel-title">Default container</div>
+                <div class="panel-width">No max-width, full width with centered auto margins</div>
+              </div>
+              <div class="code-inline">.container</div>
+            </div>
+            <div class="panel-body">
+              <div class="container demo-strip">
+                <!-- Purpose: show the default container behavior at multiple viewport sizes. -->
+                <div class="demo-label">Centered content in the default container</div>
+                <p>
+                  This block stretches to the available width while keeping readable padding on all
+                  screen sizes.
+                </p>
+                <div class="example-grid">
+                  <div class="example-card"><strong>Full width</strong> Expands to fill the available space.</div>
+                  <div class="example-card"><strong>Auto margins</strong> Centers the block inside its parent.</div>
+                  <div class="example-card"><strong>Responsive padding</strong> Keeps content off the edges.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container-xl">
+          <div class="panel">
+            <div class="panel-header">
+              <div>
+                <div class="panel-title">Small container</div>
+                <div class="panel-width">Max width: 640px</div>
+              </div>
+              <div class="code-inline">.container-sm</div>
+            </div>
+            <div class="panel-body">
+              <div class="container-sm demo-strip">
+                <div class="demo-label">Compact reading width</div>
+                <p>
+                  Useful for narrow content such as notes, forms, or dense card lists that should not
+                  stretch too far on large screens.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container-xl">
+          <div class="panel">
+            <div class="panel-header">
+              <div>
+                <div class="panel-title">Medium container</div>
+                <div class="panel-width">Max width: 768px</div>
+              </div>
+              <div class="code-inline">.container-md</div>
+            </div>
+            <div class="panel-body">
+              <div class="container-md demo-strip">
+                <div class="demo-label">Balanced content width</div>
+                <p>
+                  A practical default for content-heavy sections that need a comfortable line length
+                  without feeling overly narrow.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container-xl">
+          <div class="panel">
+            <div class="panel-header">
+              <div>
+                <div class="panel-title">Large container</div>
+                <div class="panel-width">Max width: 1024px</div>
+              </div>
+              <div class="code-inline">.container-lg</div>
+            </div>
+            <div class="panel-body">
+              <div class="container-lg demo-strip">
+                <div class="demo-label">Wide but controlled layout</div>
+                <p>
+                  Works well for dashboards, feature pages, or multi-column sections that need more
+                  room while still staying centered.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container-xl">
+          <div class="panel">
+            <div class="panel-header">
+              <div>
+                <div class="panel-title">Extra-large container</div>
+                <div class="panel-width">Max width: 1280px</div>
+              </div>
+              <div class="code-inline">.container-xl</div>
+            </div>
+            <div class="panel-body">
+              <div class="container-xl demo-strip">
+                <div class="demo-label">Largest standard layout</div>
+                <p>
+                  This variant gives wide layouts room to breathe while maintaining consistent side
+                  spacing across breakpoints.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
